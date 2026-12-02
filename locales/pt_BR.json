@@ -1,0 +1,18 @@
+{
+    "play_button_home": "▶︎ Jogar",
+    "settings_button_home": "⚙︎ Configurações",
+    "settings_label_settings": "Configurações",
+    "theme_label_settings": "🌗 Tema",
+    "dark_segmented_button_settings": "☽ Escuro",
+    "light_segmented_button_settings": "☀️ Claro",
+    "system_segmented_button_settings": "💻 Sistema",
+    "scale_label_settings": "🔍 Escala da Interface",
+    "app_language_label_settings": "💬 Idioma do Aplicativo",
+    "game_language_label_settings": "🧩 Idioma do Jogo",
+    "close_button_settings": "✖️ Fechar",
+    "exit_button_game": "Sair",
+    "user_textbox_victory": "Usuário",
+    "ai_textbox_victory": "Inteligência Artificial",
+    "go_home_button_victory": "Voltar ao Início",
+    "milestone_label_victory": "Marco Alcançado"
+}

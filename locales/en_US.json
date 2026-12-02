@@ -1,0 +1,18 @@
+{
+    "play_button_home": "▶︎ Play",
+    "settings_button_home": "⚙︎ Settings",
+    "settings_label_settings": "Settings",
+    "theme_label_settings": "🌗 Theme",
+    "dark_segmented_button_settings": "☽ Dark",
+    "light_segmented_button_settings": "☀️ Light",
+    "system_segmented_button_settings": "💻 System",
+    "scale_label_settings": "🔍 Interface Scale",
+    "app_language_label_settings": "💬 App Language",
+    "game_language_label_settings": "🧩 Game Language",
+    "close_button_settings": "✖️ Close",
+    "exit_button_game": "Exit",
+    "user_textbox_victory": "User",
+    "ai_textbox_victory": "Artificial Intelligence",
+    "go_home_button_victory": "Go Home",
+    "milestone_label_victory": "Milestone Achieved"
+}
